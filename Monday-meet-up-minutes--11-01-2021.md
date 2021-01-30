@@ -20,6 +20,11 @@
    1. Success for the past one year
    2. What went wrong and things to improve on
    3. Projects to work on this year and timeline
+   4. Roles to assign active members
+   5. Video platform
+   6. Transparency
+   7. ElixirKenya website
+
     
 
 #### Minutes
@@ -50,6 +55,53 @@
 * Projects implementing on MQTT and IOT
 * Jenga 
 * EX_USSD
+
+#### Roles to assign active members
+
+1. **Project Lead**
+
+ **Responsibilities:**
+  - Assign team members ticket/issues
+  - Ensure issues to be worked on are available
+  - Ensures project has been done according to the timeline set
+  - Reviews and merge
+  - Create releases and project roadmap
+  
+ **Members assigned**
+  - Antony Leni
+  - Magak Emmanuel
+
+2. **Lead Outreach**
+
+**Responsibilities**
+  - Recruitment of members into projects
+  - Reach out to someone who can help out when someone is stuck with an issue they are working on
+  - Ensure new members are onboarded
+  - Ensure members have attended the sessions
+  - Ensure content availability online of things related to projects
+  - Content management
+  - Ensure availability of the blog site
+
+**Members assigned**
+ - Chantelle Kyendereta
+
+3. **Developers**
+**Responsibilities**
+
+- Write code
+- Review Pull requests
+- Create ticket/Issues
+- Attend scrum meetings
+
+5. **Lead Organizer**
+
+**Responsibilities**
+- Ensures everything runs as expected 
+- Ensures meeting are scheduled with proper agendas
+
+**Members assigned**
+- Tracey Onim
+- Frank Midigo 
 
 
 #### Action points
