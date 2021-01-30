@@ -93,7 +93,7 @@
 - Create ticket/Issues
 - Attend scrum meetings
 
-5. **Lead Organizer**
+4 **Lead Organizer**
 
 **Responsibilities**
 - Ensures everything runs as expected 
@@ -102,6 +102,13 @@
 **Members assigned**
 - Tracey Onim
 - Frank Midigo 
+
+#### Video platform
+We shall switch from meets to zoom. The major reason is that we will be recording the session and zoom has a platform for that.
+
+#### Transparency
+This was majorly raised in concern of how we relate and work together as a community. 
+Community guidelines shall be updated, to guide us through. 
 
 
 #### Action points
